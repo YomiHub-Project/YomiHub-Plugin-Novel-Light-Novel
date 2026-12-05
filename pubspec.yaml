@@ -1,0 +1,17 @@
+name: yomihub_plugin_novel_light_novel
+description: Novel & Light Novel reader, TTS, ebook converter (MOBI/AZW3/FB2 to EPUB), PDF/EPUB hub, LNReader/vBook/IReader bridges for YomiHub.
+version: 0.6.8
+license: GPL-3.0
+publish_to: "none"
+
+environment:
+  sdk: ^3.13.4
+  flutter: ">=3.47.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter

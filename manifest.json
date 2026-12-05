@@ -1,0 +1,14 @@
+{
+  "id": "yomihub-plugin-novel-light-novel",
+  "name": "YomiHub Plugin Novel & Light Novel",
+  "version": "0.6.8",
+  "minAppVersion": "0.6.8",
+  "dataFiles": [
+    {
+      "path": "data/novel_runtime_presets.json",
+      "size": 511,
+      "sha256": "fe5494c0a76d0812c21459ceb829561004a6d17d02d1042921c67fd60687c163"
+    }
+  ],
+  "changelog": "Initial Method A split for Novel reader, TTS, ebook converter, Reader Hub, and LNReader/vBook/IReader bridges."
+}

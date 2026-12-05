@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "navigationRoute": "/NovelLibrary",
+  "readerHubRoute": "/ebookPdf",
+  "itemType": "novel",
+  "supportedEbookFormats": [
+    "epub",
+    "azw3",
+    "azw",
+    "mobi",
+    "kf8",
+    "prc",
+    "fb2",
+    "zip",
+    "txt",
+    "html",
+    "htm",
+    "xhtml",
+    "pdf"
+  ],
+  "bridges": {
+    "lnreader": {
+      "isolateVpnSnapshot": true
+    },
+    "vbook": {
+      "runtimeAsset": "assets/yomihub_extensions/vbook.js"
+    },
+    "ireader": {
+      "loopbackPort": 47360
+    }
+  }
+}
