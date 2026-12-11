@@ -1,15 +1,15 @@
-# SOURCE_MAP - YomiHub-Plugin-Novel-Light-Novel (0.6.9)
+# SOURCE_MAP - YomiHub-Plugin-Novel-Light-Novel (0.7.0)
 
 - **Plugin ID:** `yomihub-plugin-novel-light-novel`
 - **Package Dart:** `yomihub_plugin_novel_light_novel`
 - **Tên hiển thị (VI):** Tiểu thuyết (Light Novel)
 - **Hiển thị trên Android TV (`tvPluginIds`):** Không (ẩn trên TV)
-- **Phiên bản đồng bộ:** `0.6.9` (`minAppVersion`: `0.6.9`)
-- **Thời gian sinh (local):** `2026-12-08 22:04:37 +07:00`
-- **Thời gian sinh (UTC):** `2026-12-08T15:04:37Z`
+- **Phiên bản đồng bộ:** `0.7.0` (`minAppVersion`: `0.7.0`)
+- **Thời gian sinh (local):** `2026-12-11 08:50:09 +07:00`
+- **Thời gian sinh (UTC):** `2026-12-11T01:50:09Z`
 - **Tổng số tệp nguồn:** `34`
-- **Tổng dung lượng:** `548860` bytes
-- **Ghi chú dữ liệu `manifest_patch_069.json`:** Tính từ bản dữ liệu hiện có tại D:\A.I Project\A.I Project - YomiHub Project\YomiHub-Project\audit\audit-0.6.8\antigravity\plugins\YomiHub-Plugin-Novel-Light-Novel\data/novel_runtime_presets.json (cần tính lại nếu sửa data/ cho 0.6.9).
+- **Tổng dung lượng:** `549226` bytes
+- **Ghi chú dữ liệu `manifest_patch_070.json`:** Không tìm thấy thư mục data hiện có; cần tính lại size & sha256 trên repo đích.
 - **Bảo toàn repo đích:** Giữ nguyên `LICENSE` (GPL-3.0) và thư mục `A.I Brain - Second Brain/` khi chép `source/` và `SOURCE_MAP.md` vào repo đích.
 
 | # | Nguồn (`overlay/...`) | Đích (`source/...`) | Kích thước (bytes) | SHA-256 |
@@ -46,5 +46,5 @@
 | 30 | `overlay/lib/yomihub/reader/page_flip/page_flip_settings_tile.dart` | `source/lib/yomihub/reader/page_flip/page_flip_settings_tile.dart` | 7058 | `fdad0b173a4af1e887d23be83e8a6f72452a8ab7a371de1633d08e5c5a8f0cf0` |
 | 31 | `overlay/lib/yomihub/reader/page_flip/page_flip_view.dart` | `source/lib/yomihub/reader/page_flip/page_flip_view.dart` | 15224 | `4f0aa1f61a3f305e10076a7c198b286a964549d2ce4ac6440b4688981209d761` |
 | 32 | `overlay/lib/yomihub/reader/pdf_reader_screen.dart` | `source/lib/yomihub/reader/pdf_reader_screen.dart` | 12739 | `06ced94c8ecf69a04bc96a7c0a557aadc74b0d685f89da2705207188ee763ead` |
-| 33 | `overlay/lib/yomihub/reader/reader_hub_screen.dart` | `source/lib/yomihub/reader/reader_hub_screen.dart` | 4384 | `3ed1441774c5f44194d76ad74aab398f58680bed24eb8daaf41af3724b65dfd2` |
+| 33 | `overlay/lib/yomihub/reader/reader_hub_screen.dart` | `source/lib/yomihub/reader/reader_hub_screen.dart` | 4750 | `e37e2f13b6bcfd2e461e3345a208ad16c04b65bc4929668594fd4835b92e6fe1` |
 | 34 | `overlay/lib/yomihub/vbook/vbook_bridge.dart` | `source/lib/yomihub/vbook/vbook_bridge.dart` | 10056 | `8eee654362a19e6e5b07d615c8d7458c709441d984cc7fb9090f7bd1f72a3477` |
