@@ -1,15 +1,15 @@
-# SOURCE_MAP - YomiHub-Plugin-Novel-Light-Novel (0.7.0)
+# SOURCE_MAP - YomiHub-Plugin-Novel-Light-Novel (0.7.4)
 
 - **Plugin ID:** `yomihub-plugin-novel-light-novel`
 - **Package Dart:** `yomihub_plugin_novel_light_novel`
 - **Tên hiển thị (VI):** Tiểu thuyết (Light Novel)
 - **Hiển thị trên Android TV (`tvPluginIds`):** Không (ẩn trên TV)
-- **Phiên bản đồng bộ:** `0.7.0` (`minAppVersion`: `0.7.0`)
-- **Thời gian sinh (local):** `2026-12-11 08:50:09 +07:00`
-- **Thời gian sinh (UTC):** `2026-12-11T01:50:09Z`
+- **Phiên bản đồng bộ:** `0.7.4` (`minAppVersion`: `0.7.4`)
+- **Thời gian sinh (local):** `2026-12-24 23:20:07 +07:00`
+- **Thời gian sinh (UTC):** `2026-12-24T16:20:07Z`
 - **Tổng số tệp nguồn:** `34`
-- **Tổng dung lượng:** `549226` bytes
-- **Ghi chú dữ liệu `manifest_patch_070.json`:** Không tìm thấy thư mục data hiện có; cần tính lại size & sha256 trên repo đích.
+- **Tổng dung lượng:** `551313` bytes
+- **Ghi chú dữ liệu `manifest_patch_074.json`:** Không tìm thấy thư mục data hiện có; cần tính lại size & sha256 trên repo đích.
 - **Bảo toàn repo đích:** Giữ nguyên `LICENSE` (GPL-3.0) và thư mục `A.I Brain - Second Brain/` khi chép `source/` và `SOURCE_MAP.md` vào repo đích.
 
 | # | Nguồn (`overlay/...`) | Đích (`source/...`) | Kích thước (bytes) | SHA-256 |
@@ -24,10 +24,10 @@
 | 8 | `overlay/lib/eval/lnreader/js_libs.dart` | `source/lib/eval/lnreader/js_libs.dart` | 4505 | `2b6d7624a22f7a045b0328fc672d1e58f3bdc5dd64501c79140636ccf1c4edad` |
 | 9 | `overlay/lib/eval/lnreader/js_polyfills.dart` | `source/lib/eval/lnreader/js_polyfills.dart` | 17650 | `ccb975cc43e88570b200af0da5830bcc446843b9d089e3aa059dab790f1491ba` |
 | 10 | `overlay/lib/eval/lnreader/m_plugin.dart` | `source/lib/eval/lnreader/m_plugin.dart` | 3536 | `d0c51e3548eb74a98cd5951107b675a6a291ad9a3546afd580926442fa74e6e9` |
-| 11 | `overlay/lib/eval/lnreader/service.dart` | `source/lib/eval/lnreader/service.dart` | 23504 | `2182800131bd1272acd731579cbe088a2a30054e394db8c524136991ec231332` |
+| 11 | `overlay/lib/eval/lnreader/service.dart` | `source/lib/eval/lnreader/service.dart` | 23596 | `946f98774f0a9711da4b5e72c482f675387b18321034b1eb7b8caa0cab0ac4ae` |
 | 12 | `overlay/lib/modules/novel/novel_reader_controller_provider.dart` | `source/lib/modules/novel/novel_reader_controller_provider.dart` | 2616 | `39c128474dcc65a0231e0a10d9b4607f9d59268d7aef5877501872c0d46158d6` |
 | 13 | `overlay/lib/modules/novel/novel_reader_controller_provider.g.dart` | `source/lib/modules/novel/novel_reader_controller_provider.g.dart` | 2805 | `23e821f25e198c1138e1cd7de60ddc28f09d5b3cdc56b54f745d98e78f715493` |
-| 14 | `overlay/lib/modules/novel/novel_reader_view.dart` | `source/lib/modules/novel/novel_reader_view.dart` | 116537 | `60b3541f0ab8c76ed90729bcac7e11555ac7a71d3478c8a4060f921d38710a98` |
+| 14 | `overlay/lib/modules/novel/novel_reader_view.dart` | `source/lib/modules/novel/novel_reader_view.dart` | 116775 | `5f73b1978d3ec4248e3ee4b8ad192ed428ee2ecb4195366e395a531a6fd41e62` |
 | 15 | `overlay/lib/modules/novel/tts/novel_tts_service.dart` | `source/lib/modules/novel/tts/novel_tts_service.dart` | 15134 | `4915269701a59c6a92cdaff9ee0690f7334e59ad01d692862f4bdcb4f0f7e938` |
 | 16 | `overlay/lib/modules/novel/tts/tts_player_bar.dart` | `source/lib/modules/novel/tts/tts_player_bar.dart` | 6871 | `23c66bd9ab9f770555aff2cd8be116a750de9b3b0e851174f22b12ae62e181b2` |
 | 17 | `overlay/lib/modules/novel/tts/tts_settings_tab.dart` | `source/lib/modules/novel/tts/tts_settings_tab.dart` | 12482 | `e34c9a72093dbf1fc27e96765490e841e0b977eece9c57d9a0b032f52e125715` |
@@ -43,8 +43,8 @@
 | 27 | `overlay/lib/yomihub/reader/novel_translate.dart` | `source/lib/yomihub/reader/novel_translate.dart` | 7101 | `b3102a60cda6f089cc5bac018239e494dac7198b604ad0996be295fb858b3a23` |
 | 28 | `overlay/lib/yomihub/reader/page_flip/page_curl_painter.dart` | `source/lib/yomihub/reader/page_flip/page_curl_painter.dart` | 9818 | `26f031016b627aa3a117bd6a82a6b2b2ab4e5b40501497a312c202c6d3fda6a0` |
 | 29 | `overlay/lib/yomihub/reader/page_flip/page_flip_effect.dart` | `source/lib/yomihub/reader/page_flip/page_flip_effect.dart` | 4694 | `c51dd946af33cbfd25ee7a594b7527f7c25f84b3c69bb56989abad0902fa7fd5` |
-| 30 | `overlay/lib/yomihub/reader/page_flip/page_flip_settings_tile.dart` | `source/lib/yomihub/reader/page_flip/page_flip_settings_tile.dart` | 7058 | `fdad0b173a4af1e887d23be83e8a6f72452a8ab7a371de1633d08e5c5a8f0cf0` |
+| 30 | `overlay/lib/yomihub/reader/page_flip/page_flip_settings_tile.dart` | `source/lib/yomihub/reader/page_flip/page_flip_settings_tile.dart` | 7346 | `12145e6d22fdb846036b6e964fdf1761cf04839de0ce2f98cbaf7f5fa3b68898` |
 | 31 | `overlay/lib/yomihub/reader/page_flip/page_flip_view.dart` | `source/lib/yomihub/reader/page_flip/page_flip_view.dart` | 15224 | `4f0aa1f61a3f305e10076a7c198b286a964549d2ce4ac6440b4688981209d761` |
 | 32 | `overlay/lib/yomihub/reader/pdf_reader_screen.dart` | `source/lib/yomihub/reader/pdf_reader_screen.dart` | 12739 | `06ced94c8ecf69a04bc96a7c0a557aadc74b0d685f89da2705207188ee763ead` |
 | 33 | `overlay/lib/yomihub/reader/reader_hub_screen.dart` | `source/lib/yomihub/reader/reader_hub_screen.dart` | 4750 | `e37e2f13b6bcfd2e461e3345a208ad16c04b65bc4929668594fd4835b92e6fe1` |
-| 34 | `overlay/lib/yomihub/vbook/vbook_bridge.dart` | `source/lib/yomihub/vbook/vbook_bridge.dart` | 10056 | `8eee654362a19e6e5b07d615c8d7458c709441d984cc7fb9090f7bd1f72a3477` |
+| 34 | `overlay/lib/yomihub/vbook/vbook_bridge.dart` | `source/lib/yomihub/vbook/vbook_bridge.dart` | 11525 | `23680b44a0696a76c30d387c9bcd596c01ed51aa9406c80290283ff47f5fa36a` |
