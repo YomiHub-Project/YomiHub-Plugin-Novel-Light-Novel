@@ -1,15 +1,15 @@
-# SOURCE_MAP - YomiHub-Plugin-Novel-Light-Novel (0.7.5)
+# SOURCE_MAP - YomiHub-Plugin-Novel-Light-Novel (0.7.6)
 
 - **Plugin ID:** `yomihub-plugin-novel-light-novel`
 - **Package Dart:** `yomihub_plugin_novel_light_novel`
 - **Tên hiển thị (VI):** Tiểu thuyết (Light Novel)
 - **Hiển thị trên Android TV (`tvPluginIds`):** Không (ẩn trên TV)
-- **Phiên bản đồng bộ:** `0.7.5` (`minAppVersion`: `0.7.5`)
-- **Thời gian sinh (local):** `2026-12-28 20:51:53 +07:00`
-- **Thời gian sinh (UTC):** `2026-12-28T13:51:53Z`
+- **Phiên bản đồng bộ:** `0.7.6` (`minAppVersion`: `0.7.6`)
+- **Thời gian sinh (local):** `2026-12-31 21:32:08 +07:00`
+- **Thời gian sinh (UTC):** `2026-12-31T14:32:08Z`
 - **Tổng số tệp nguồn:** `34`
-- **Tổng dung lượng:** `556304` bytes
-- **Ghi chú dữ liệu `manifest_patch_075.json`:** Không tìm thấy thư mục data hiện có; cần tính lại size & sha256 trên repo đích.
+- **Tổng dung lượng:** `558055` bytes
+- **Ghi chú dữ liệu `manifest_patch_076.json`:** Không tìm thấy thư mục data hiện có; cần tính lại size & sha256 trên repo đích.
 - **Bảo toàn repo đích:** Giữ nguyên `LICENSE` (GPL-3.0) và thư mục `A.I Brain - Second Brain/` khi chép `source/` và `SOURCE_MAP.md` vào repo đích.
 
 | # | Nguồn (`overlay/...`) | Đích (`source/...`) | Kích thước (bytes) | SHA-256 |
@@ -47,4 +47,4 @@
 | 31 | `overlay/lib/yomihub/reader/page_flip/page_flip_view.dart` | `source/lib/yomihub/reader/page_flip/page_flip_view.dart` | 15224 | `4f0aa1f61a3f305e10076a7c198b286a964549d2ce4ac6440b4688981209d761` |
 | 32 | `overlay/lib/yomihub/reader/pdf_reader_screen.dart` | `source/lib/yomihub/reader/pdf_reader_screen.dart` | 12943 | `48f29536b806cf8f511f95b702bc564954f9e62acf6086813223bf7c81979e60` |
 | 33 | `overlay/lib/yomihub/reader/reader_hub_screen.dart` | `source/lib/yomihub/reader/reader_hub_screen.dart` | 4750 | `e37e2f13b6bcfd2e461e3345a208ad16c04b65bc4929668594fd4835b92e6fe1` |
-| 34 | `overlay/lib/yomihub/vbook/vbook_bridge.dart` | `source/lib/yomihub/vbook/vbook_bridge.dart` | 11525 | `23680b44a0696a76c30d387c9bcd596c01ed51aa9406c80290283ff47f5fa36a` |
+| 34 | `overlay/lib/yomihub/vbook/vbook_bridge.dart` | `source/lib/yomihub/vbook/vbook_bridge.dart` | 13276 | `0b34cb8d60c85bf9d313b831366df14f9c4e5527cae9089fafbf65a03acf180c` |
